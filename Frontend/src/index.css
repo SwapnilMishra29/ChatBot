@@ -1,0 +1,10 @@
+
+@import "tailwindcss";
+/* scrollbar small */
+.custom-scrollbar::-webkit-scrollbar { width: 6px; height: 6px; }
+.custom-scrollbar::-webkit-scrollbar-thumb { background: #888; border-radius: 10px; }
+
+/* optional small responsive tweak */
+@media (max-width: 900px) {
+  aside { display: none; } /* or adapt layout for mobile */
+}
